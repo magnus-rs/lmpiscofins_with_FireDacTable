@@ -1,0 +1,709 @@
+object FRM_Relatorio: TFRM_Relatorio
+  Left = 0
+  Top = 0
+  Caption = 'Relatorio'
+  ClientHeight = 474
+  ClientWidth = 1097
+  Color = clBtnFace
+  Font.Charset = DEFAULT_CHARSET
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'Tahoma'
+  Font.Style = []
+  OldCreateOrder = False
+  PixelsPerInch = 96
+  TextHeight = 13
+  object RL_ImpPlanilha: TRLReport
+    Left = -8
+    Top = 0
+    Width = 1123
+    Height = 794
+    DataSource = FRM_ImpPlanilha.DS_Terraco
+    Font.Charset = DEFAULT_CHARSET
+    Font.Color = clBlack
+    Font.Height = -13
+    Font.Name = 'Arial'
+    Font.Style = []
+    PageSetup.Orientation = poLandscape
+    object BandCabecalho: TRLBand
+      Left = 38
+      Top = 38
+      Width = 1047
+      Height = 43
+      Margins.BottomMargin = 1.000000000000000000
+      BandType = btHeader
+      object RLLabel1: TRLLabel
+        Left = 443
+        Top = 0
+        Width = 160
+        Height = 16
+        Align = faCenterTop
+        Caption = 'C'#225'lculos de PIS e COFINS'
+      end
+      object RLLabel2: TRLLabel
+        Left = 118
+        Top = 21
+        Width = 176
+        Height = 16
+        Caption = 'Percentual de Rateio do M'#234's:'
+      end
+      object RLDBText1: TRLDBText
+        Left = 331
+        Top = 23
+        Width = 33
+        Height = 14
+        Alignment = taRightJustify
+        DataField = 'Rateio'
+        DataSource = FRM_ImpPlanilha.DS_Energia
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -11
+        Font.Name = 'Arial'
+        Font.Style = []
+        ParentFont = False
+        Text = ''
+      end
+      object RLLabel3: TRLLabel
+        Left = 494
+        Top = 23
+        Width = 58
+        Height = 16
+        Align = faCenterBottom
+        Font.Charset = DEFAULT_CHARSET
+        Font.Color = clBlack
+        Font.Height = -13
+        Font.Name = 'Arial'
+        Font.Style = [fsUnderline]
+        ParentFont = False
+      end
+    end
+    object BandSubTerraco: TRLSubDetail
+      Left = 38
+      Top = 81
+      Width = 1047
+      Height = 80
+      AllowedBands = [btDetail, btSummary]
+      DataSource = FRM_ImpPlanilha.DS_Terraco
+      object BandDetalhesTerraco: TRLBand
+        Left = 0
+        Top = 33
+        Width = 1047
+        Height = 18
+        Margins.TopMargin = 1.000000000000000000
+        AutoSize = True
+        object RLDBText2: TRLDBText
+          Left = 235
+          Top = 4
+          Width = 59
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'Participante'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText3: TRLDBText
+          Left = 323
+          Top = 4
+          Width = 55
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'ValorTotal'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText4: TRLDBText
+          Left = 470
+          Top = 4
+          Width = 81
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'BaseCalculo'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText5: TRLDBText
+          Left = 580
+          Top = 4
+          Width = 31
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'PercentPis'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText6: TRLDBText
+          Left = 623
+          Top = 4
+          Width = 61
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'ValorPis'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText7: TRLDBText
+          Left = 716
+          Top = 4
+          Width = 53
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'PercentCofins'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText8: TRLDBText
+          Left = 788
+          Top = 4
+          Width = 78
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'ValorCofins'
+          DataSource = FRM_ImpPlanilha.DS_Terraco
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+      end
+      object BandRodapeTerraco: TRLBand
+        Left = 0
+        Top = 51
+        Width = 1047
+        Height = 19
+        Margins.TopMargin = 1.000000000000000000
+        AutoSize = True
+        BandType = btFooter
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = True
+        Borders.DrawRight = False
+        Borders.DrawBottom = False
+        object RLLabel11: TRLLabel
+          Left = 324
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel12: TRLLabel
+          Left = 497
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel13: TRLLabel
+          Left = 630
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel14: TRLLabel
+          Left = 812
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object BandCabecalhoTerraco: TRLBand
+        Left = 0
+        Top = 0
+        Width = 1047
+        Height = 33
+        BandType = btHeader
+        object RLLabel4: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 1047
+          Height = 16
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'Terra'#231'o / Salas (CST 01)'
+          Color = clSilver
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentColor = False
+          ParentFont = False
+          Transparent = False
+        end
+        object RLLabel5: TRLLabel
+          Left = 323
+          Top = 19
+          Width = 55
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'Valor Total'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel6: TRLLabel
+          Left = 500
+          Top = 19
+          Width = 51
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'B. C'#225'lculo'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel7: TRLLabel
+          Left = 580
+          Top = 19
+          Width = 31
+          Height = 14
+          Align = faBottomOnly
+          Caption = '% PIS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel8: TRLLabel
+          Left = 644
+          Top = 19
+          Width = 40
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'Val. PIS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel9: TRLLabel
+          Left = 716
+          Top = 19
+          Width = 53
+          Height = 14
+          Align = faBottomOnly
+          Caption = '% COFINS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel10: TRLLabel
+          Left = 804
+          Top = 19
+          Width = 62
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'Val. COFINS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+    end
+    object BandSubReceitasFinanceiras: TRLSubDetail
+      Left = 38
+      Top = 161
+      Width = 1047
+      Height = 80
+      AllowedBands = [btDetail, btSummary]
+      DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+      object BandDetalhesReceitasFinanceiras: TRLBand
+        Left = 0
+        Top = 33
+        Width = 1047
+        Height = 18
+        Margins.TopMargin = 1.000000000000000000
+        AutoSize = True
+        object RLDBText9: TRLDBText
+          Left = 218
+          Top = 4
+          Width = 76
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'Nome da Conta'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText10: TRLDBText
+          Left = 323
+          Top = 4
+          Width = 55
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'ValorTotal'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText11: TRLDBText
+          Left = 470
+          Top = 4
+          Width = 81
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'BaseCalculo'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText12: TRLDBText
+          Left = 580
+          Top = 4
+          Width = 31
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'PercentPis'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText13: TRLDBText
+          Left = 623
+          Top = 4
+          Width = 61
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'ValorPis'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText14: TRLDBText
+          Left = 716
+          Top = 4
+          Width = 53
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'PercentCofins'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+        object RLDBText15: TRLDBText
+          Left = 788
+          Top = 4
+          Width = 78
+          Height = 14
+          Align = faTopOnly
+          Alignment = taRightJustify
+          DataField = 'ValorCofins'
+          DataSource = FRM_ImpPlanilha.DS_ReceitasFin
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+          Text = ''
+        end
+      end
+      object BandRodapeReceitasFinanceiras: TRLBand
+        Left = 0
+        Top = 51
+        Width = 1047
+        Height = 19
+        Margins.TopMargin = 1.000000000000000000
+        AutoSize = True
+        BandType = btFooter
+        Borders.Sides = sdCustom
+        Borders.DrawLeft = False
+        Borders.DrawTop = True
+        Borders.DrawRight = False
+        Borders.DrawBottom = False
+        object RLLabel15: TRLLabel
+          Left = 324
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel16: TRLLabel
+          Left = 497
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel17: TRLLabel
+          Left = 630
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel18: TRLLabel
+          Left = 812
+          Top = 5
+          Width = 54
+          Height = 14
+          Align = faBottomOnly
+          Alignment = taRightJustify
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+      object BandCabecalhoReceitasFinanceiras: TRLBand
+        Left = 0
+        Top = 0
+        Width = 1047
+        Height = 33
+        BandType = btHeader
+        object RLLabel19: TRLLabel
+          Left = 0
+          Top = 0
+          Width = 1047
+          Height = 16
+          Align = faTop
+          Alignment = taCenter
+          Caption = 'Receitas Financeiras (CST 01)'
+          Color = clSilver
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -13
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentColor = False
+          ParentFont = False
+          Transparent = False
+        end
+        object RLLabel20: TRLLabel
+          Left = 323
+          Top = 19
+          Width = 55
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'Valor Total'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel21: TRLLabel
+          Left = 500
+          Top = 19
+          Width = 51
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'B. C'#225'lculo'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel22: TRLLabel
+          Left = 580
+          Top = 19
+          Width = 31
+          Height = 14
+          Align = faBottomOnly
+          Caption = '% PIS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel23: TRLLabel
+          Left = 644
+          Top = 19
+          Width = 40
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'Val. PIS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel24: TRLLabel
+          Left = 716
+          Top = 19
+          Width = 53
+          Height = 14
+          Align = faBottomOnly
+          Caption = '% COFINS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+        object RLLabel25: TRLLabel
+          Left = 804
+          Top = 19
+          Width = 62
+          Height = 14
+          Align = faBottomOnly
+          Caption = 'Val. COFINS'
+          Font.Charset = DEFAULT_CHARSET
+          Font.Color = clBlack
+          Font.Height = -11
+          Font.Name = 'Arial'
+          Font.Style = []
+          ParentFont = False
+        end
+      end
+    end
+  end
+end

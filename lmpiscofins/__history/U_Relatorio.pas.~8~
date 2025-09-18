@@ -1,0 +1,41 @@
+unit U_Relatorio;
+
+interface
+
+uses
+  Winapi.Windows, Winapi.Messages, System.SysUtils, System.Variants, System.Classes, Vcl.Graphics,
+  Vcl.Controls, Vcl.Forms, Vcl.Dialogs, RLReport;
+
+type
+  TFRM_Relatorio = class(TForm)
+    RL_ImpPlanilha: TRLReport;
+    BandCabecalho: TRLBand;
+    RLLabel1: TRLLabel;
+    RLLabel2: TRLLabel;
+    RLDBText1: TRLDBText;
+    RLLabel3: TRLLabel;
+    BandTerraco: TRLBand;
+    RLSubDetail1: TRLSubDetail;
+    RLLabel4: TRLLabel;
+    RLLabel5: TRLLabel;
+    RLLabel6: TRLLabel;
+    RLLabel7: TRLLabel;
+    RLLabel8: TRLLabel;
+    RLLabel9: TRLLabel;
+    RLLabel10: TRLLabel;
+  private
+    { Private declarations }
+  public
+    { Public declarations }
+  end;
+
+var
+  FRM_Relatorio: TFRM_Relatorio;
+
+implementation
+
+{$R *.dfm}
+
+uses U_ImpPlanilha;
+
+end.
